@@ -25,6 +25,7 @@ public class BD_Final_Protocol : ModuleRules
 
 		PublicIncludePaths.AddRange(new string[] {
 			"BD_Final_Protocol",
+			"BD_Final_Protocol/Bomb",
 			"BD_Final_Protocol/Variant_Horror",
 			"BD_Final_Protocol/Variant_Horror/UI",
 			"BD_Final_Protocol/Variant_Shooter",
