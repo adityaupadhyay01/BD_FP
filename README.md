@@ -26,3 +26,10 @@ Keep the project on a path without spaces and outside OneDrive.
 | `Source/BD_Final_Protocol/` | Player character, controller, game mode (from the First Person template) |
 | `Content/` | Maps and assets (stored with Git LFS) |
 | `Config/` | Project settings |
+
+## License / Usage
+Copyright (c) 2026 Aditya Upadhyay and the BD: Final Protocol team. All rights reserved.
+
+This repository is for team members only. No one outside the team has permission to use, copy, modify, distribute, or publish any part of this code, its assets, or the game design, in whole or in part, without written permission from the project owner.
+
+Unreal Engine template code and content included here belong to Epic Games and are used under the Unreal Engine EULA.
